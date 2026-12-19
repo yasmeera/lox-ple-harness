@@ -1,0 +1,5 @@
+name: lox-ple-harness
+model_api: google-cloud/claude-opus-5-5
+serve: python3 {src}/serve.py
+env:
+  MAX_OUTPUT_TOKENS: "32000"
